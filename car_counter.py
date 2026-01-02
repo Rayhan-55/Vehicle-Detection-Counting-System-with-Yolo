@@ -21,7 +21,7 @@ classNames = ["person", "bicycle", "car", "motorbike", "aeroplane", "bus", "trai
               "teddy bear", "hair drier", "toothbrush", "pen"]
 
 # Mask
-mask = cv.imread("Photos/Masking.png")
+mask = cv.imread("your masked photo")
 
 # Tracker
 traker = Sort(max_age=20, min_hits=2, iou_threshold=0.3)
@@ -36,7 +36,7 @@ total_count = 0
 already_counted = set()
 
 # Video capture
-cap = cv.VideoCapture("Video/traffic_1.mp4")
+cap = cv.VideoCapture("your video /camera num")
 cap.set(3, 1280)
 cap.set(4, 720)
 
